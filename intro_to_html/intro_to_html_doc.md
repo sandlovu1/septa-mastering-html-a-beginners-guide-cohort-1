@@ -34,3 +34,17 @@
   - For example:
         1. <img src="image.jpg" alt="Description of image">
 - Here, src is an attribute specifying the source of the image, and alt is an attribute providing alternative text for the image.
+
+#### Best Practices
+
+- Use <p> tags to break up long sections of text into manageable chunks.
+
+- Avoid nesting <p> tags within each other; they should contain only text and inline elements.
+
+- Use <br> sparingly, typically for addresses, poems, or other content where line breaks are semantically meaningful.
+
+- Avoid using <br> to create space between paragraphs or other blocks of content; use CSS for styling.
+
+##### Horizontal Rules (<hr>)
+
+- Horizontal rules are used to visually separate content on a webpage. The <hr> tag creates a thematic break or shift in the content.
