@@ -8,7 +8,7 @@
 
 - It's a markup language that defines the structure and layout of a webpage
 
-### Key Characteristics of HTML
+## Key Characteristics of HTML
 
 - Platform Independent: HTML documents can be viewed on any device with a web browser.
 
@@ -49,7 +49,7 @@
 
 - Horizontal rules are used to visually separate content on a webpage. The `<hr>` tag creates a thematic break or shift in the content.
 
-## Working with Attributes
+# Working with Attributes
 
 - In HTML, attributes provide additional information about elements and help customize the behavior or presentation of those elements.
 
