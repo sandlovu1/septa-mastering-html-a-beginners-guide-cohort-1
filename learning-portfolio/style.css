@@ -10,7 +10,7 @@ nav ul li {
     float: left;
 }
 
-nav ul li a{
+nav ul li a {
     display: block;
     color: white;
     text-align: center;
@@ -18,6 +18,19 @@ nav ul li a{
     text-decoration: none;
 }
 
-nav ul li a:hover{
+nav ul li a:hover {
     background-color: #111;
+}
+
+#intro {
+    background-color: #cdcdcd;
+}
+
+.intro {
+    background-color: #c5c5c5;
+    float: left;
+}
+
+aside {
+    float: right;
 }
