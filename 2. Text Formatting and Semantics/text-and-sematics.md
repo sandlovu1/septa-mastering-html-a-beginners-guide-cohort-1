@@ -37,3 +37,40 @@
 1. `<header>`: Represents a group of introductory or navigational aids, usually containing headings, logos, or navigation links.
 
 1. `<footer>`: Defines a footer for a document or section, often containing contact information, copyrights, or related links.
+
+# Lists and Quotes
+
+> 1. Ordered Lists `(<ol>)`
+>
+- An ordered list is used when the order of the list items is important, such as a set of instructions or a ranking
+
+> 1. Unordered Lists `(<ul>)`
+>
+- An unordered list is used when the order of the items is not important.
+
+> 1. List Items `(<li>)`
+>
+- The `<li>` tag is used to define each item in a list, whether the list is ordered or unordered. It is a child element of either the `<ol>` or `<ul>` tag.
+
+> 1. Definition Lists `(<dl>, <dt>, <dd>)`
+>
+- A definition list is used to create a list of terms and their descriptions. It consists of a `<dl>` (definition list) element, containing one or more `<dt>` (definition term) elements and `<dd>` (definition description) elements.
+
+### Example
+
+`<dl>`
+    `<dt>`HTML`</dt>`
+    `<dd>`HyperText Markup Language, the language used to create web pages.`</dd>`
+    `<dt>`CSS`</dt>`
+    `<dd>`Cascading Style Sheets, a language used to style HTML documents.`</dd>`
+    `<dt>`JavaScript`</dt>`
+    `<dd>`A programming language used to make web pages interactive.`</dd>`
+`</dl>`
+
+## Quotes
+
+>1. Blockquotes `(<blockquote>)`
+>
+- The `<blockquote>` tag is used for quoting a large section of text from another source
+
+> 1. Inline Quotes `(<q>)`
