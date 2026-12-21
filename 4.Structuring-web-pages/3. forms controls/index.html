@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Controls</title>
+</head>
+
+<body>
+    <section class="form-controls">
+        <h2>Form Controls</h2>
+        <form action="">
+            <p>choose your favourite color:</p>
+
+            <input type="radio" id="red" name="color" value="red">
+            <label for="red">Red</label><br>
+
+            <input type="radio" id="blue" name="color" value="blue">
+            <label for="blue">Blue</label><br>
+
+            <input type="radio" id="green" name="color" value="green">
+            <label for="green">Green</label>
+        </form>
+
+        <form>
+            <p>Select your interests:</p>
+            <input type="checkbox" id="coding" name="interest" value="coding">
+            <label for="coding">Coding</label><br>
+            <input type="checkbox" id="design" name="interest" value="design">
+            <label for="design">Design</label><br>
+            <input type="checkbox" id="writing" name="interest" value="writing">
+            <label for="writing">Writing</label>
+        </form>
+
+        <form>
+            <p>Select your country:</p>
+            <select name="country">
+                <option value="usa">United States</option>
+                <option value="canada">Canada</option>
+                <option value="mexico">Mexico</option>
+            </select>
+        </form>
+
+        <h2>File Uploads and Hidden Fields</h2>
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <p>Upload your resume:</p>
+            <input type="file" name="resume">
+            <button type="submit">Upload</button>
+        </form>
+
+        <form action="/submit" method="post">
+            <input type="hidden" name="user_id" value="12345">
+            <input type="text" name="username">
+            <button type="submit">Submit</button>
+        </form>
+
+        <h2>Validation and Accessibility</h2>
+        <form>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" minlength="6" required><br>
+            <button type="submit">Submit</button>
+        </form>
+
+
+    </section>
+</body>
+
+</html>
