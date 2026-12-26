@@ -8,25 +8,38 @@
 </head>
 
 <body>
-    <h1 id="main-heading">Welcome to the DOM</h1>
+    <!-- <h1 id="main-heading">Welcome to the DOM</h1>
     <p class="description">This is a paragraph.</p>
     <button id="change-text">Change Text</button>
-    <canvas id='myCanvas' width='200' height='200'></canvas>
-
+    <canvas id='myCanvas' width='200' height='200'></canvas> -->
+    <button id="get-location">Get Location</button>
+    <p id="location"></p>
     <script>
         //Accession DOM elements
-        const heading = document.getElementById('main-heading');
-        const button = document.getElementById('change-text');
+        // const heading = document.getElementById('main-heading');
+        // const button = document.getElementById('change-text');
 
-        const canvas = document.getElementById('myCanvas');
+        // const canvas = document.getElementById('myCanvas');
 
-        const ctx = canvas.getContext('2d');
-        ctx.fillStyle = 'blue'
-        ctx.fillRect(50, 50, 100, 100)
+        // const ctx = canvas.getContext('2d');
+        // ctx.fillStyle = 'blue'
+        // ctx.fillRect(50, 50, 100, 100)
 
-        button.addEventListener('click', () => {
-            heading.textContent = "New Dom"
-        })
+        // button.addEventListener('click', () => {
+        //     heading.textContent = "New Dom"
+        // })
+
+        document.getElementById('get-location').addEventListener('click', () => {
+            navigator.geolocation.getCurrentPosition((position) => {
+                const latitude = position.coords.latitude;
+                const longitude = position.coords.longitude;
+
+                document.getElementById('location').textContent = `
+                Latitude: ${latitude}, Longitude: ${longitude}`;
+            }, (error) => {
+                console.error(error);
+            });
+        });
     </script>
 </body>
 

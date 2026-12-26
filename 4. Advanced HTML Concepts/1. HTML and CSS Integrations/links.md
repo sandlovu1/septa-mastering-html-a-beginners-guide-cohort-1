@@ -59,3 +59,63 @@
 > - `navigator.geolocation.getCurrentPosition(success, error, options)`: Retrieves the current position of the user.
 >
 > - `navigator.geolocation.watchPosition(success, error, options)`: Continuously watches the user’s position.
+
+    document.getElementById('get-location').addEventListener('click', ()  => {
+    navigator.geolocation.getCurrentPosition((position) => {
+    const latitude = position.coords.latitude;
+    const longitude = position.coords.longitude;
+
+    document.getElementById('location').textContent = `
+        Latitude: ${latitude}, Longitude: ${longitude}`;
+        }, (error) => {
+                console.error(error);
+        });
+    });
+
+## 3. Web Storage API
+>
+> The Web Storage API provides two storage mechanisms: localStorage and sessionStorage. These allow web applications to store data on the client side
+>
+> - `localStorage`: Stores data with no expiration time.
+>
+> - `sessionStorage`: Stores data for the duration of the page session.
+
+- Key Methods:
+>
+> - `setItem(key, value)`: Stores a value in storage.
+> - `getItem(key)`: Retrieves a value from storage.
+> - `removeItem(key)`: Removes a value from storage.
+> - `clear()`: Clears all data from storage.
+
+- `<meta name="description" content="Learn HTML and CSS with comprehensive tutorials.">`
+
+## 2. Structured Data
+>
+> -Structured data helps search engines understand the content of your pages. It is often implemented using JSON-LD (JavaScript Object Notation for Linked Data).
+>
+> `<script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "My Company",
+    "url": "http://www.mycompany.com",
+    "logo": "http://www.mycompany.com/logo.png"
+    }
+    </script>`
+
+- Lazy loading is a technique that delays the loading of non-critical resources (such as images and iframes) until they are needed. This improves initial page load times and reduces overall resource consumption.
+
+- `<img src="large-image.jpg" alt="Large Image" loading="lazy">`
+- `<iframe src="https://www.example.com" loading="lazy"></iframe>`
+
+### 1. Browser Caching
+
+- Browser caching involves setting cache headers so that browsers store files locally without re-downloading them on subsequent visits.
+>
+> - `Cache-Control: max-age=3600, must-revalidate`
+
+### 2. CDN (Content Delivery Network)
+
+- A CDN is a network of distributed servers that cache and deliver content from a location closer to the user. This reduces latency and improves load times for users globally.
+>
+> - `<link rel="stylesheet" href="https://cdn.example.com/styles.css">`
